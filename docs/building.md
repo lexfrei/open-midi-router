@@ -1,6 +1,6 @@
 # Building MIDI Router
 
-MIDI Router requires macOS 14 or later, Swift 6, Xcode and XcodeGen. The Makefile defines the build and verification commands. `project.yml` is the source for the generated Xcode project and application version; do not edit the generated project.
+MIDI Router requires macOS 14 or later, Swift 6, Xcode 26 or later and XcodeGen. Xcode 26 is the first version that compiles the Icon Composer application icon. The Makefile defines the build and verification commands. `project.yml` is the source for the generated Xcode project and application version; do not edit the generated project.
 
 ## Build the application
 
