@@ -33,7 +33,11 @@ make app-store TEAM_ID=<team id> BUILD_NUMBER=<build number>
 
 `make app-sandbox` builds an ad-hoc-signed sandboxed application at `.build/sandbox/Build/Products/Release/Open MIDI Router.app` for local checks. `make app-store` archives the application, signs it with the `Apple Distribution` identity and the `MIDI Router Mac App Store` provisioning profile (override with `STORE_PROFILE`), and exports `.build/app-store/Open MIDI Router.pkg` signed with the `3rd Party Mac Developer Installer` identity. Both identities and the profile must be installed locally.
 
-The App Store workflow runs when a GitHub release is published, or manually. It checks that the release tag matches `MARKETING_VERSION`, builds with `make app-store` using `<run number>.<run attempt>` as the build number, and uploads the package to App Store Connect. Submitting the build for review stays in App Store Connect. The workflow reads these repository secrets:
+The App Store workflow runs when a GitHub release is published, except prereleases, or when it is started manually from a tag. It runs only from the tag `v<MARKETING_VERSION>`, builds with `make app-store` using `<run number>.<run attempt>` as the build number, and uploads the package to App Store Connect. Submitting the build for review stays in App Store Connect.
+
+Build numbers come from the workflow run counter, and App Store Connect rejects a build number that is not higher than the last one uploaded. Upload builds only through the workflow; a manual upload with a higher `BUILD_NUMBER` blocks later workflow uploads until the run counter passes it.
+
+The job runs in the `app-store` environment, which requires the repository owner to approve each run and accepts only `v*` tags. The signing secrets are environment secrets, so a workflow on another branch cannot read them:
 
 | Secret | Content |
 | --- | --- |
