@@ -29,13 +29,13 @@ targets:
         buildPhase: resources
     settings:
       base:
-        PRODUCT_NAME: MIDI Router
+        PRODUCT_NAME: Open MIDI Router
         PRODUCT_MODULE_NAME: MIDIRouterApp
         PRODUCT_BUNDLE_IDENTIFIER: dev.lexfrei.midi-router
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         GENERATE_INFOPLIST_FILE: YES
         INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.music
-        INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription: MIDI Router uses the system Bluetooth MIDI window to connect devices you choose.
+        INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription: Open MIDI Router uses the system Bluetooth MIDI window to connect devices you choose.
         INFOPLIST_KEY_NSPrincipalClass: NSApplication
     dependencies:
       - package: MIDIRouter

@@ -1,7 +1,7 @@
 SHELL := /bin/bash
 ROOT := $(CURDIR)
 DERIVED := $(ROOT)/.build/xcode
-APP := $(DERIVED)/Build/Products/Release/MIDI Router.app
+APP := $(DERIVED)/Build/Products/Release/Open MIDI Router.app
 
 .PHONY: check test lint format app ui-test ui-smoke race-check run
 

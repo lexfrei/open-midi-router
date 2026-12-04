@@ -1,6 +1,6 @@
-# Building MIDI Router
+# Building Open MIDI Router
 
-MIDI Router requires macOS 14 or later, Swift 6, Xcode 26 or later and XcodeGen. Xcode 26 is the first version that compiles the Icon Composer application icon. The Makefile defines the build and verification commands. `project.yml` is the source for the generated Xcode project and application version; do not edit the generated project.
+Open MIDI Router requires macOS 14 or later, Swift 6, Xcode 26 or later and XcodeGen. Xcode 26 is the first version that compiles the Icon Composer application icon. The Makefile defines the build and verification commands. `project.yml` is the source for the generated Xcode project and application version; do not edit the generated project.
 
 ## Build the application
 
@@ -9,7 +9,7 @@ From the repository root:
 ```bash
 make check
 make app
-open ".build/xcode/Build/Products/Release/MIDI Router.app"
+open ".build/xcode/Build/Products/Release/Open MIDI Router.app"
 ```
 
 `make app` builds a universal arm64/x86_64 application, verifies its ad-hoc signature and checks that its BSD license is included. It does not produce a Developer ID signature or notarization.

@@ -473,7 +473,7 @@ final class AppState: ObservableObject {
     func saveAs() {
         let panel = NSSavePanel()
         panel.allowedContentTypes = [.json]
-        panel.nameFieldStringValue = "MIDI Router.json"
+        panel.nameFieldStringValue = "Open MIDI Router.json"
         guard panel.runModal() == .OK, let url = panel.url else { return }
         do {
             try SessionStore(url: url).save(isDemo ? savedSession ?? session : session)

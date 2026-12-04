@@ -1,6 +1,6 @@
 # Protocol support
 
-MIDI Router requires macOS 14 or later and builds for arm64 and x86_64. It routes MIDI 1.0 and MIDI 2.0 through CoreMIDI; protocol conversion occurs at legacy destinations rather than reducing native MIDI 2.0 traffic to byte messages.
+Open MIDI Router requires macOS 14 or later and builds for arm64 and x86_64. It routes MIDI 1.0 and MIDI 2.0 through CoreMIDI; protocol conversion occurs at legacy destinations rather than reducing native MIDI 2.0 traffic to byte messages.
 
 ## Routing behavior
 
