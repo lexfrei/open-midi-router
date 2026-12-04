@@ -186,7 +186,7 @@ struct Patchbay: View {
             let labels = state.session.setup.routes.compactMap { route -> CableLabel? in
                 guard let points = endpoints(route, layout: layout) else { return nil }
                 return CableLabel(
-                    id: route.id, anchor: CableCurve(start: points.0, end: points.1).midpoint,
+                    id: route.id, curve: CableCurve(start: points.0, end: points.1),
                     size: labelSizes[route.id] ?? CGSize(width: 44, height: 28))
             }
             let obstacles = layout.frames.map { id, frame in
