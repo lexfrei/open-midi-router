@@ -3,6 +3,7 @@ import Foundation
 public struct SessionStore: Sendable {
     public let url: URL
     public init(url: URL) { self.url = url }
+    // The directory predates the Open MIDI Router name; renaming it would orphan existing sessions.
     public static var standard: SessionStore {
         SessionStore(
             url: FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask)[0]

@@ -66,6 +66,7 @@ public final class MIDIEngine: @unchecked Sendable {
     private var activity: [String: UInt64] = [:]
     private var running = false
 
+    // The default name keeps the virtual ports "MIDI Router In" and "MIDI Router Out" that DAWs bind to by name.
     public init(
         session: Session, privateEndpoints: Bool = false, name: String = "MIDI Router", identityURL: URL? = nil,
         inputCapacity: Int = 8192, monitorCapacity: Int = 2048

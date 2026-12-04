@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <clipPath id="side">
+      <path d="M132 400 V620 A380 180 0 0 0 892 620 V400 Z"/>
+    </clipPath>
+  </defs>
+  <g transform="translate(512 512) scale(1.16) translate(-512 -510)">
+    <path d="M132 400 V620 A380 180 0 0 0 892 620 V400 Z" fill="#C9692C"/>
+    <ellipse cx="512" cy="400" rx="380" ry="180" fill="#FF964A"/>
+    <ellipse cx="512" cy="400" rx="380" ry="180" fill="none" stroke="#1C2129" stroke-width="14" clip-path="url(#side)"/>
+  </g>
+</svg>

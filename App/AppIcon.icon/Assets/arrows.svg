@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <g transform="translate(512 512) scale(1.16) translate(-512 -510)">
+    <g transform="translate(512 400) scale(1 0.4737)" fill="#F5EDDB">
+      <polygon points="90,-26 230,-26 230,-62 320,0 230,62 230,26 90,26" transform="rotate(-45)"/>
+      <polygon points="90,-26 230,-26 230,-62 320,0 230,62 230,26 90,26" transform="rotate(135)"/>
+      <polygon points="320,-26 180,-26 180,-62 90,0 180,62 180,26 320,26" transform="rotate(-135)"/>
+      <polygon points="320,-26 180,-26 180,-62 90,0 180,62 180,26 320,26" transform="rotate(45)"/>
+    </g>
+  </g>
+</svg>

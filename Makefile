@@ -1,10 +1,10 @@
 SHELL := /bin/bash
 ROOT := $(CURDIR)
 DERIVED := $(ROOT)/.build/xcode
-APP := $(DERIVED)/Build/Products/Release/MIDI Router.app
+APP := $(DERIVED)/Build/Products/Release/Open MIDI Router.app
 ENTITLEMENTS := $(ROOT)/App/MIDIRouter.entitlements
 SANDBOX_DERIVED := $(ROOT)/.build/sandbox
-SANDBOX_APP := $(SANDBOX_DERIVED)/Build/Products/Release/MIDI Router.app
+SANDBOX_APP := $(SANDBOX_DERIVED)/Build/Products/Release/Open MIDI Router.app
 STORE_DIR := $(ROOT)/.build/app-store
 STORE_PROFILE ?= MIDI Router Mac App Store
 TEAM_ID ?=
@@ -51,8 +51,8 @@ app-store:
 	plutil -insert installerSigningCertificate -string '3rd Party Mac Developer Installer' "$(STORE_DIR)/ExportOptions.plist"
 	plutil -insert provisioningProfiles -json '{"dev.lexfrei.midi-router":"$(STORE_PROFILE)"}' "$(STORE_DIR)/ExportOptions.plist"
 	xcodebuild -exportArchive -archivePath "$(STORE_DIR)/MIDIRouter.xcarchive" -exportPath "$(STORE_DIR)" -exportOptionsPlist "$(STORE_DIR)/ExportOptions.plist"
-	pkgutil --check-signature "$(STORE_DIR)/MIDI Router.pkg"
-	@printf '\n%s\n' "$(STORE_DIR)/MIDI Router.pkg"
+	pkgutil --check-signature "$(STORE_DIR)/Open MIDI Router.pkg"
+	@printf '\n%s\n' "$(STORE_DIR)/Open MIDI Router.pkg"
 
 ui-test:
 	xcodegen generate --spec "$(ROOT)/project.yml"
