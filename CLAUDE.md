@@ -30,7 +30,7 @@ Swift 6, macOS 14+, Xcode 26+ (for the Icon Composer application icon) and Xcode
 - Support arrow navigation, Return/Space activation, typeahead, Escape, outside-click dismissal and focus return to the trigger. Separators and unavailable options are disabled. Show a read-only value only when no enabled alternative exists: a sole replacement for a missing selection must remain selectable.
 - Use semantic light/dark colors, scalable text, Reduce Motion support and accessibility labels. Hidden-window rendering checks prove layout, not OS pointer/keyboard delivery or VoiceOver behavior.
 - Keep patchbay drag connections point-to-point; SRC connectors can fan out to multiple destinations. Cable hit-testing and Delete must respect focus: text editing must never delete a route.
-- Place cable labels at the curve midpoint; displace them only to resolve overlaps, retaining a connector to the anchor.
+- Place cable labels at the curve midpoint. When a label overlaps another label or an obstacle, or another cable passes through it, slide it along its own cable to a position that avoids all three; if none exists, take the first position on its own cable that overlaps no label or obstacle, even if another cable crosses it. Leave the cable, with a connector to the midpoint, only when every position on it is covered.
 - SRC activity means MIDI receipt on the Mac, including when no outgoing route exists; it does not indicate destination audio.
 - Hide saved offline devices at launch. Only an observed online-to-offline transition receives the 30-second visibility grace period. Retain routes and device configuration while offline.
 
