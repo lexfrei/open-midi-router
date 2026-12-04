@@ -1,6 +1,16 @@
 # Building Open MIDI Router
 
-Open MIDI Router requires macOS 14 or later, Swift 6, Xcode 26 or later and XcodeGen. Xcode 26 is the first version that compiles the Icon Composer application icon. The Makefile defines the build and verification commands. `project.yml` is the source for the generated Xcode project and application version; do not edit the generated project.
+Open MIDI Router requires macOS 14 or later, Swift 6 and Xcode 26 or later. Xcode 26 is the first version that compiles the Icon Composer application icon. The Makefile defines the build and verification commands. `MIDIRouter.xcodeproj` is committed and edited directly, in Xcode or as text. `App/Sources` and `App/UITests` are folder-synchronized groups: Swift files added to or removed from them join or leave their target without a project change.
+
+## Application version
+
+`MARKETING_VERSION` (the user-visible version) and `CURRENT_PROJECT_VERSION` (the build number) are project-level build settings in `MIDIRouter.xcodeproj/project.pbxproj`, set once in each of the Debug and Release project configurations. Targets do not override them. To release a new version, change both `MARKETING_VERSION` lines to the same value, for example:
+
+```bash
+sed -i '' 's/MARKETING_VERSION = 0.2.3;/MARKETING_VERSION = 0.2.4;/' MIDIRouter.xcodeproj/project.pbxproj
+```
+
+The App Store workflow fails unless both configurations hold the same numeric version and it runs from the matching `v<version>` tag. It overrides `CURRENT_PROJECT_VERSION` with its own build number, so the committed value only applies to local builds.
 
 ## Build the application
 
@@ -72,6 +82,6 @@ The UI-test runner disables hardened runtime because an ad-hoc runner cannot loa
 
 ## Dependencies
 
-Routing uses Apple frameworks. Presentation uses the shared [ASCIIUI](https://github.com/lexfrei/ascii-ui) Swift package. Package versions are recorded in `Package.swift`, `Package.resolved` and `project.yml`.
+Routing uses Apple frameworks. Presentation uses the shared [ASCIIUI](https://github.com/lexfrei/ascii-ui) Swift package. Package versions are recorded in `Package.swift` and `Package.resolved` for the Swift package, and in `MIDIRouter.xcodeproj` with its `project.xcworkspace/xcshareddata/swiftpm/Package.resolved` for the application.
 
 See [protocol support](protocol-support.md) for the routing contract and remaining verification limits.
