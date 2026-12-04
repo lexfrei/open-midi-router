@@ -1,0 +1,29 @@
+{
+  "fill" : {
+    "solid" : "srgb:0.10980,0.12941,0.16078,1.00000"
+  },
+  "groups" : [
+    {
+      "layers" : [
+        {
+          "image-name" : "arrows.svg",
+          "name" : "arrows"
+        },
+        {
+          "image-name" : "port.svg",
+          "name" : "port"
+        },
+        {
+          "image-name" : "body.svg",
+          "name" : "body"
+        }
+      ]
+    }
+  ],
+  "supported-platforms" : {
+    "squares" : [
+      "iOS",
+      "macOS"
+    ]
+  }
+}

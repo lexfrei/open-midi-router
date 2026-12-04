@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <g transform="translate(512 512) scale(1.16) translate(-512 -510)">
+    <g transform="translate(512 690) scale(0.64)">
+      <circle r="140" fill="#F5EDDB"/>
+      <circle r="116" fill="#1C2129"/>
+      <rect x="-16" y="92" width="32" height="30" fill="#F5EDDB"/>
+      <g fill="#F5EDDB">
+        <circle cx="-74" cy="0" r="17"/>
+        <circle cx="-52" cy="-52" r="17"/>
+        <circle cx="0" cy="-74" r="17"/>
+        <circle cx="52" cy="-52" r="17"/>
+        <circle cx="74" cy="0" r="17"/>
+      </g>
+    </g>
+  </g>
+</svg>

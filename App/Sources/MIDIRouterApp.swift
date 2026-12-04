@@ -22,7 +22,7 @@ struct MIDIRouterApp: App {
         }
     }
     var body: some Scene {
-        Window("MIDI Router", id: "main") {
+        Window("Open MIDI Router", id: "main") {
             ContentView(state: state)
                 .onAppear {
                     delegate.state = state
@@ -111,9 +111,9 @@ struct RouterCommands: Commands {
             }
         }
         CommandGroup(replacing: .help) {
-            Button("MIDI Router Help") {
+            Button("Open MIDI Router Help") {
                 NSApp.orderFrontStandardAboutPanel(options: [
-                    .applicationName: "MIDI Router",
+                    .applicationName: "Open MIDI Router",
                     .applicationVersion: Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String
                         ?? "Development",
                     .credits: NSAttributedString(
@@ -138,7 +138,7 @@ struct RouterSettings: View {
                 Button("Larger") { state.changeTextSize(0.1) }.disabled(state.session.textScale >= 2)
             }
             Text(
-                "Closing the window keeps routing active. Quit MIDI Router to stop routing and release its notes."
+                "Closing the window keeps routing active. Quit Open MIDI Router to stop routing and release its notes."
             )
             Text(
                 "MIDI 1.0 and native MIDI 2.0 routing. Legacy destinations may require conversion. No accounts, activation or network service required."

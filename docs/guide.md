@@ -1,10 +1,10 @@
-# Using MIDI Router
+# Using Open MIDI Router
 
 ## Make a connection
 
-Connect your MIDI devices to the Mac and open MIDI Router. Drag an input connector onto an output connector. You can also click the connectors in sequence or choose **New Route**. Click the selected input again to cancel a pending connection. Connection hints appear while the setup has no routes and return if you remove the last route.
+Connect your MIDI devices to the Mac and launch Open MIDI Router. Drag an input connector onto an output connector. You can also click the connectors in sequence or choose **New Route**. Click the selected input again to cancel a pending connection. Connection hints appear while the setup has no routes and return if you remove the last route.
 
-Connect one input to several outputs to layer instruments. Connect several inputs to one output to combine controllers. MIDI Router does not synthesize or route audio; choose the receiving instrument's audio output separately.
+Connect one input to several outputs to layer instruments. Connect several inputs to one output to combine controllers. Open MIDI Router does not synthesize or route audio; choose the receiving instrument's audio output separately.
 
 Click a cable, its label or a row in Route List to open its settings. **AUTO** preserves the incoming MIDI channel. Selecting a channel sends channel messages on that channel. **Transpose** shifts notes by semitones. Notes outside the supported pitch range are not sent.
 
@@ -36,7 +36,7 @@ Route changes and preset recall release notes and sustain owned by the previous 
 
 ## Manage devices and views
 
-Use **Devices** to rename, reorder, hide or rebind ports. Names and layout changes are local to MIDI Router. Hiding a device does not disable its routes.
+Use **Devices** to rename, reorder, hide or rebind ports. Names and layout changes are local to Open MIDI Router. Hiding a device does not disable its routes.
 
 Saved devices that are absent at launch stay hidden. A device that disconnects while the app is running remains visible for 30 seconds, then disappears without losing its configuration. Enable **Show Offline Devices** to inspect or rebind it. Reconnection restores its visibility.
 

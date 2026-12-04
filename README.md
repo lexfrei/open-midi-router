@@ -1,8 +1,10 @@
-# MIDI Router
+# Open MIDI Router
+
+<img src="docs/images/logo.svg" width="160" alt="Open MIDI Router icon: a router puck with routing arrows and a MIDI DIN-5 port">
 
 Connect keyboards, synths and music apps without opening a DAW. Draw a connection, send one controller to several instruments, and save the setup for next time.
 
-**[Download for macOS](https://github.com/lexfrei/midi-router/releases/latest)** · [Getting started](docs/guide.md) · [Build from source](docs/building.md)
+**[Download for macOS](https://github.com/lexfrei/open-midi-router/releases/latest)** · [Getting started](docs/guide.md) · [Build from source](docs/building.md)
 
 macOS 14 or later. Apple Silicon and Intel. Free and open source, with no accounts, activation, telemetry or paid feature tiers.
 
@@ -12,7 +14,7 @@ macOS 14 or later. Apple Silicon and Intel. Free and open source, with no accoun
 
 Drag from an input to an output to create a route. Connect the same input to another destination to layer instruments, or send several controllers to the same synth. There is no route or device limit.
 
-Use USB MIDI devices, Bluetooth MIDI connections and virtual ports for music apps. MIDI Router handles MIDI, not audio: sound still comes from your instrument or software synth.
+Use USB MIDI devices, Bluetooth MIDI connections and virtual ports for music apps. Open MIDI Router handles MIDI, not audio: sound still comes from your instrument or software synth.
 
 Click a cable to change its channel or transpose notes. **AUTO** keeps the original channel. **Port Slots** give individual channels their own connectors, so you can send different parts of a performance to different instruments. Editors open beside the connection without moving the rest of the setup.
 
@@ -50,9 +52,11 @@ Open **View > MIDI Monitor** to inspect notes, controllers, channels and routed 
 
 ## Install
 
-1. Download the universal macOS ZIP from [Releases](https://github.com/lexfrei/midi-router/releases/latest).
-2. Unzip it and move **MIDI Router.app** to **Applications**.
+1. Download the universal macOS ZIP from [Releases](https://github.com/lexfrei/open-midi-router/releases/latest).
+2. Unzip it and move **Open MIDI Router.app** to **Applications**.
 3. Open the app, connect a MIDI device and draw a route.
+
+Upgrading from a release named MIDI Router? Quit it and delete **MIDI Router.app** from **Applications**. Open MIDI Router keeps your session, presets and the **MIDI Router In** and **MIDI Router Out** virtual ports.
 
 This release is ad-hoc signed, not Developer ID signed or notarized. If macOS cannot verify the developer, follow [Apple's instructions for opening a trusted app](https://support.apple.com/en-us/102445): after trying to open it, use **System Settings > Privacy & Security > Open Anyway**. Do not override a warning that an app contains malware or will damage your Mac.
 

@@ -1,14 +1,14 @@
-# MIDI Router
+# Open MIDI Router
 
 ## Build and verification
 
-Swift 6, macOS 14+, Xcode and XcodeGen are required. The routing libraries use only Apple frameworks. The application consumes the shared ASCIIUI Swift package for presentation. The Makefile is authoritative for build and verification commands; `project.yml` defines the generated Xcode project and application version. Do not edit generated `.xcodeproj` files.
+Swift 6, macOS 14+, Xcode 26+ (for the Icon Composer application icon) and XcodeGen are required. The routing libraries use only Apple frameworks. The application consumes the shared ASCIIUI Swift package for presentation. The Makefile is authoritative for build and verification commands; `project.yml` defines the generated Xcode project and application version. Do not edit generated `.xcodeproj` files.
 
 - `make check`: strict Swift format lint and all Swift package tests, including CoreMIDI integration and hidden-window rendering tests.
 - `make lint` / `make format`: check / apply the repository's Swift formatting.
 - `make test`: all package tests. Run one test with `swift test --filter RoutingTests/testLayeringDoesNotMultiplyClockOrSysEx`.
 - `make race-check`: package tests under Thread Sanitizer.
-- `make app`: build and verify an ad-hoc-signed universal arm64/x86_64 application at `.build/xcode/Build/Products/Release/MIDI Router.app`. Override the build directory with `make app DERIVED=/absolute/path`.
+- `make app`: build and verify an ad-hoc-signed universal arm64/x86_64 application at `.build/xcode/Build/Products/Release/Open MIDI Router.app`. Override the build directory with `make app DERIVED=/absolute/path`.
 - `make run`: run the development application; obtain permission before launching it alongside or replacing an active instance.
 - `make ui-smoke`: accessible-control and appearance smoke tests without synthetic drag or keyboard input.
 - `make ui-test`: full XCTest UI suite, including native input delivery; requires input-automation authorization and an isolated GUI session.

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="688" viewBox="64 168 896 688">
+  <defs>
+    <clipPath id="side">
+      <path d="M132 400 V620 A380 180 0 0 0 892 620 V400 Z"/>
+    </clipPath>
+  </defs>
+  <g transform="translate(512 512) scale(1.16) translate(-512 -510)">
+    <path d="M132 400 V620 A380 180 0 0 0 892 620 V400 Z" fill="#C9692C"/>
+    <ellipse cx="512" cy="400" rx="380" ry="180" fill="#FF964A"/>
+    <ellipse cx="512" cy="400" rx="380" ry="180" fill="none" stroke="#1C2129" stroke-width="14" clip-path="url(#side)"/>
+    <g transform="translate(512 400) scale(1 0.4737)" fill="#F5EDDB">
+      <polygon points="90,-26 230,-26 230,-62 320,0 230,62 230,26 90,26" transform="rotate(-45)"/>
+      <polygon points="90,-26 230,-26 230,-62 320,0 230,62 230,26 90,26" transform="rotate(135)"/>
+      <polygon points="320,-26 180,-26 180,-62 90,0 180,62 180,26 320,26" transform="rotate(-135)"/>
+      <polygon points="320,-26 180,-26 180,-62 90,0 180,62 180,26 320,26" transform="rotate(45)"/>
+    </g>
+    <g transform="translate(512 690) scale(0.64)">
+      <circle r="140" fill="#F5EDDB"/>
+      <circle r="116" fill="#1C2129"/>
+      <rect x="-16" y="92" width="32" height="30" fill="#F5EDDB"/>
+      <g fill="#F5EDDB">
+        <circle cx="-74" cy="0" r="17"/>
+        <circle cx="-52" cy="-52" r="17"/>
+        <circle cx="0" cy="-74" r="17"/>
+        <circle cx="52" cy="-52" r="17"/>
+        <circle cx="74" cy="0" r="17"/>
+      </g>
+    </g>
+  </g>
+</svg>
