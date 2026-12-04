@@ -1,5 +1,7 @@
 # Open MIDI Router
 
+<img src="docs/images/logo.svg" width="160" alt="Open MIDI Router icon: a router puck with routing arrows and a MIDI DIN-5 port">
+
 Connect keyboards, synths and music apps without opening a DAW. Draw a connection, send one controller to several instruments, and save the setup for next time.
 
 **[Download for macOS](https://github.com/lexfrei/open-midi-router/releases/latest)** · [Getting started](docs/guide.md) · [Build from source](docs/building.md)
