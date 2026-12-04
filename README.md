@@ -4,7 +4,7 @@
 
 Connect keyboards, synths and music apps without opening a DAW. Draw a connection, send one controller to several instruments, and save the setup for next time.
 
-**[Download for macOS](https://github.com/lexfrei/open-midi-router/releases/latest)** · [Getting started](docs/guide.md) · [Build from source](docs/building.md)
+**[Download for macOS](https://github.com/lexfrei/open-midi-router/releases/latest)** · [Getting started](docs/guide.md) · [Build from source](docs/building.md) · [Privacy](docs/privacy.md)
 
 macOS 14 or later. Apple Silicon and Intel. Free and open source, with no accounts, activation, telemetry or paid feature tiers.
 
