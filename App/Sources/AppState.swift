@@ -67,7 +67,8 @@ final class AppState: ObservableObject {
     private var polling: Task<Void, Never>?
     private var demoPlayback: Task<Void, Never>?
     private var savedSession: Session?
-    private var bluetooth: CABTLEMIDIWindowController?
+    private var bluetooth: NSWindowController?
+    var makeBluetoothWindow: () -> NSWindowController = { CABTLEMIDIWindowController() }
 
     init(
         store: SessionStore = .standard, initial: Session? = nil, startEngine: Bool = true,
@@ -456,7 +457,12 @@ final class AppState: ObservableObject {
         routingDiagnostics = []
     }
     func openBluetooth() {
-        if bluetooth == nil { bluetooth = CABTLEMIDIWindowController() }
+        // CABTLEMIDIWindowController stops scanning and releases its Bluetooth connection manager
+        // when its window closes, and builds a new one only when the window first loads. A reopened
+        // controller therefore shows frozen device state, so only a window still on screen is reused.
+        if bluetooth?.window.map({ $0.isVisible || $0.isMiniaturized }) != true {
+            bluetooth = makeBluetoothWindow()
+        }
         bluetooth?.showWindow(nil)
     }
     func openSession() {
