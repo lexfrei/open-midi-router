@@ -2,7 +2,7 @@
 
 ## Build and verification
 
-Swift 6, macOS 14+, Xcode 26+ (for the Icon Composer application icon) and XcodeGen are required. The routing libraries use only Apple frameworks. The application consumes the shared ASCIIUI Swift package for presentation. The Makefile is authoritative for build and verification commands; `project.yml` defines the generated Xcode project and application version. Do not edit generated `.xcodeproj` files.
+Swift 6, macOS 14+ and Xcode 26+ (for the Icon Composer application icon) are required. The routing libraries use only Apple frameworks. The application consumes the shared ASCIIUI Swift package for presentation. The Makefile is authoritative for build and verification commands. The committed `MIDIRouter.xcodeproj` is the source of the application targets, build settings, scheme and version (`MARKETING_VERSION`, `CURRENT_PROJECT_VERSION`); `App/Sources` and `App/UITests` are folder-synchronized groups, so adding or removing a Swift file there needs no project edit. Keep `xcuserdata` out of git.
 
 - `make check`: strict Swift format lint and all Swift package tests, including CoreMIDI integration and hidden-window rendering tests.
 - `make lint` / `make format`: check / apply the repository's Swift formatting.

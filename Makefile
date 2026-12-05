@@ -24,14 +24,12 @@ format:
 	swift format format --in-place --recursive "$(ROOT)/Sources" "$(ROOT)/App" "$(ROOT)/Tests" "$(ROOT)/Package.swift"
 
 app:
-	xcodegen generate --spec "$(ROOT)/project.yml"
 	xcodebuild -project "$(ROOT)/MIDIRouter.xcodeproj" -scheme MIDIRouter -configuration Release -destination 'generic/platform=macOS' -derivedDataPath "$(DERIVED)" ARCHS='arm64 x86_64' ONLY_ACTIVE_ARCH=NO build
 	codesign --verify --deep --strict "$(APP)"
 	cmp "$(ROOT)/LICENSE" "$(APP)/Contents/Resources/LICENSE"
 	@printf '\n%s\n' "$(APP)"
 
 app-sandbox:
-	xcodegen generate --spec "$(ROOT)/project.yml"
 	xcodebuild -project "$(ROOT)/MIDIRouter.xcodeproj" -scheme MIDIRouter -configuration Release -destination 'generic/platform=macOS' -derivedDataPath "$(SANDBOX_DERIVED)" ARCHS='arm64 x86_64' ONLY_ACTIVE_ARCH=NO MIDI_ROUTER_ENTITLEMENTS="$(ENTITLEMENTS)" build
 	codesign --verify --deep --strict "$(SANDBOX_APP)"
 	codesign --display --entitlements - "$(SANDBOX_APP)" 2>/dev/null | grep -q com.apple.security.app-sandbox
@@ -39,7 +37,6 @@ app-sandbox:
 
 app-store:
 	@test -n "$(TEAM_ID)" || { echo 'TEAM_ID is required' >&2; exit 1; }
-	xcodegen generate --spec "$(ROOT)/project.yml"
 	rm -rf "$(STORE_DIR)"
 	xcodebuild -project "$(ROOT)/MIDIRouter.xcodeproj" -scheme MIDIRouter -configuration Release -destination 'generic/platform=macOS' -archivePath "$(STORE_DIR)/MIDIRouter.xcarchive" ARCHS='arm64 x86_64' ONLY_ACTIVE_ARCH=NO DEVELOPMENT_TEAM="$(TEAM_ID)" MIDI_ROUTER_ENTITLEMENTS="$(ENTITLEMENTS)" $(if $(BUILD_NUMBER),CURRENT_PROJECT_VERSION="$(BUILD_NUMBER)") archive
 	plutil -create xml1 "$(STORE_DIR)/ExportOptions.plist"
@@ -55,11 +52,9 @@ app-store:
 	@printf '\n%s\n' "$(STORE_DIR)/Open MIDI Router.pkg"
 
 ui-test:
-	xcodegen generate --spec "$(ROOT)/project.yml"
 	xcodebuild -project "$(ROOT)/MIDIRouter.xcodeproj" -scheme MIDIRouter -configuration Debug -destination 'platform=macOS' -derivedDataPath "$(DERIVED)" -parallel-testing-enabled NO test
 
 ui-smoke:
-	xcodegen generate --spec "$(ROOT)/project.yml"
 	xcodebuild -project "$(ROOT)/MIDIRouter.xcodeproj" -scheme MIDIRouter -configuration Debug -destination 'platform=macOS' -derivedDataPath "$(DERIVED)" -parallel-testing-enabled NO -only-testing:MIDIRouterUITests/RoutingUITests/testAccessibleRoutingAndRoomLayouts test
 
 race-check:

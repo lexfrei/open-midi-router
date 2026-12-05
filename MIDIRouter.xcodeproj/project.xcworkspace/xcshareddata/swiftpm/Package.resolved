@@ -1,0 +1,15 @@
+{
+  "originHash" : "62a8fba890e35aeaaf9b36154f1f22fe4e521ba2ccd4edc2fb954eb010cf4793",
+  "pins" : [
+    {
+      "identity" : "ascii-ui",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lexfrei/ascii-ui.git",
+      "state" : {
+        "revision" : "06e5c671d242b1e8dc731a7d4cd5e18ca397a91e",
+        "version" : "0.1.0"
+      }
+    }
+  ],
+  "version" : 3
+}

@@ -1,0 +1,496 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		32E885C5AAAA0CD31584A4A7 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = A6589F4A204619B87307554D /* AppIcon.icon */; };
+		5578F0755F19872256325600 /* ASCIIUI in Frameworks */ = {isa = PBXBuildFile; productRef = 79A52C53D782F6AAC6889F7B /* ASCIIUI */; };
+		712915FD259F43393B554F17 /* RouterCore in Frameworks */ = {isa = PBXBuildFile; productRef = 1B4A28930054C39618E6BDE2 /* RouterCore */; };
+		BE3FEA18A35937F430D0C0F5 /* LICENSE in Resources */ = {isa = PBXBuildFile; fileRef = 318CA96B39FA9D054F3CA9AB /* LICENSE */; };
+		DBE238D38E5D4573F718F8CA /* RouterMIDI in Frameworks */ = {isa = PBXBuildFile; productRef = B9367F535A3CDD2617D4FB8D /* RouterMIDI */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		DC5B64D2D2E5F232EC3CB871 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 03A491BEF4C449E98715FB0B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C44E88798F00B99B68F737C1;
+			remoteInfo = MIDIRouter;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		318CA96B39FA9D054F3CA9AB /* LICENSE */ = {isa = PBXFileReference; path = LICENSE; sourceTree = "<group>"; };
+		A6589F4A204619B87307554D /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = wrapper.icon; path = AppIcon.icon; sourceTree = "<group>"; };
+		CF2C80EEEAB7ACEFBCF2C8DC /* MIDIRouterUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MIDIRouterUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		DD1490B318F088138285AB25 /* MIDIRouter.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MIDIRouter.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		C7118BF7D0C7E925C7F62A07 /* Sources */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		180AF01EA9592F91388DF7A8 /* UITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = UITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		16BD9CD7DB3B0C221D40F049 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				712915FD259F43393B554F17 /* RouterCore in Frameworks */,
+				DBE238D38E5D4573F718F8CA /* RouterMIDI in Frameworks */,
+				5578F0755F19872256325600 /* ASCIIUI in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		069AD62313AE5222CAC0EE97 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				A6589F4A204619B87307554D /* AppIcon.icon */,
+				C7118BF7D0C7E925C7F62A07 /* Sources */,
+				180AF01EA9592F91388DF7A8 /* UITests */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		374F6FA1290D400A81064F8E = {
+			isa = PBXGroup;
+			children = (
+				318CA96B39FA9D054F3CA9AB /* LICENSE */,
+				069AD62313AE5222CAC0EE97 /* App */,
+				867760BD92EDBBB70D313A52 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		867760BD92EDBBB70D313A52 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DD1490B318F088138285AB25 /* MIDIRouter.app */,
+				CF2C80EEEAB7ACEFBCF2C8DC /* MIDIRouterUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A17C6AD7CBC9DB474146F7BD /* MIDIRouterUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B7335AFC1F67D81CEA43664F /* Build configuration list for PBXNativeTarget "MIDIRouterUITests" */;
+			buildPhases = (
+				9C090D423196F131694D120F /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				276EEB9FA5C5E0202FC62432 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				180AF01EA9592F91388DF7A8 /* UITests */,
+			);
+			name = MIDIRouterUITests;
+			packageProductDependencies = (
+			);
+			productName = MIDIRouterUITests;
+			productReference = CF2C80EEEAB7ACEFBCF2C8DC /* MIDIRouterUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		C44E88798F00B99B68F737C1 /* MIDIRouter */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B1AF6BDAABFECF86FBC32506 /* Build configuration list for PBXNativeTarget "MIDIRouter" */;
+			buildPhases = (
+				2A63706F1011BA3585984B80 /* Sources */,
+				342605E5F710349EDB80227E /* Resources */,
+				16BD9CD7DB3B0C221D40F049 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				C7118BF7D0C7E925C7F62A07 /* Sources */,
+			);
+			name = MIDIRouter;
+			packageProductDependencies = (
+				1B4A28930054C39618E6BDE2 /* RouterCore */,
+				B9367F535A3CDD2617D4FB8D /* RouterMIDI */,
+				79A52C53D782F6AAC6889F7B /* ASCIIUI */,
+			);
+			productName = MIDIRouter;
+			productReference = DD1490B318F088138285AB25 /* MIDIRouter.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		03A491BEF4C449E98715FB0B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					A17C6AD7CBC9DB474146F7BD = {
+						ProvisioningStyle = Manual;
+						TestTargetID = C44E88798F00B99B68F737C1;
+					};
+					C44E88798F00B99B68F737C1 = {
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = 4B5D21C1D8BD5C59B20B3AFB /* Build configuration list for PBXProject "MIDIRouter" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 374F6FA1290D400A81064F8E;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				6642B4752D5EFF0337659CB2 /* XCRemoteSwiftPackageReference "ascii-ui" */,
+				85E0DBBF285C2BACCCE7843E /* XCLocalSwiftPackageReference "." */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 867760BD92EDBBB70D313A52 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C44E88798F00B99B68F737C1 /* MIDIRouter */,
+				A17C6AD7CBC9DB474146F7BD /* MIDIRouterUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		342605E5F710349EDB80227E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				32E885C5AAAA0CD31584A4A7 /* AppIcon.icon in Resources */,
+				BE3FEA18A35937F430D0C0F5 /* LICENSE in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2A63706F1011BA3585984B80 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9C090D423196F131694D120F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		276EEB9FA5C5E0202FC62432 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C44E88798F00B99B68F737C1 /* MIDIRouter */;
+			targetProxy = DC5B64D2D2E5F232EC3CB871 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1CC2D1A333C8C3C71F39F8CB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "dev.lexfrei.midi-router.uitests";
+				SDKROOT = macosx;
+				TEST_TARGET_NAME = MIDIRouter;
+			};
+			name = Release;
+		};
+		412CFB047D487869C011E6FB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "$(MIDI_ROUTER_ENTITLEMENTS)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.music";
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Open MIDI Router uses the system Bluetooth MIDI window to connect devices you choose.";
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "dev.lexfrei.midi-router";
+				PRODUCT_MODULE_NAME = MIDIRouterApp;
+				PRODUCT_NAME = "Open MIDI Router";
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		7AB10006A6D6173CFCFCD291 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "$(MIDI_ROUTER_ENTITLEMENTS)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.music";
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Open MIDI Router uses the system Bluetooth MIDI window to connect devices you choose.";
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "dev.lexfrei.midi-router";
+				PRODUCT_MODULE_NAME = MIDIRouterApp;
+				PRODUCT_NAME = "Open MIDI Router";
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		80A4B3F04932E37C462368C9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 3;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.2.3;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		CDAA593CF2D0884F61853FFC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "dev.lexfrei.midi-router.uitests";
+				SDKROOT = macosx;
+				TEST_TARGET_NAME = MIDIRouter;
+			};
+			name = Debug;
+		};
+		E5746DB63F8F29342ABDC026 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 3;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.2.3;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4B5D21C1D8BD5C59B20B3AFB /* Build configuration list for PBXProject "MIDIRouter" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				80A4B3F04932E37C462368C9 /* Debug */,
+				E5746DB63F8F29342ABDC026 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B1AF6BDAABFECF86FBC32506 /* Build configuration list for PBXNativeTarget "MIDIRouter" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				412CFB047D487869C011E6FB /* Debug */,
+				7AB10006A6D6173CFCFCD291 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B7335AFC1F67D81CEA43664F /* Build configuration list for PBXNativeTarget "MIDIRouterUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CDAA593CF2D0884F61853FFC /* Debug */,
+				1CC2D1A333C8C3C71F39F8CB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		85E0DBBF285C2BACCCE7843E /* XCLocalSwiftPackageReference "." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = .;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		6642B4752D5EFF0337659CB2 /* XCRemoteSwiftPackageReference "ascii-ui" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lexfrei/ascii-ui.git";
+			requirement = {
+				kind = exactVersion;
+				version = 0.1.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		1B4A28930054C39618E6BDE2 /* RouterCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = RouterCore;
+		};
+		79A52C53D782F6AAC6889F7B /* ASCIIUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6642B4752D5EFF0337659CB2 /* XCRemoteSwiftPackageReference "ascii-ui" */;
+			productName = ASCIIUI;
+		};
+		B9367F535A3CDD2617D4FB8D /* RouterMIDI */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = RouterMIDI;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 03A491BEF4C449E98715FB0B /* Project object */;
+}

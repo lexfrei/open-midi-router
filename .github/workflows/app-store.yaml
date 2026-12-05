@@ -22,8 +22,6 @@ jobs:
     env:
       DEVELOPER_DIR: /Applications/Xcode_26.3.app/Contents/Developer
       TEAM_ID: 8MCK24K5U5
-      XCODEGEN_VERSION: 2.49.0
-      XCODEGEN_SHA256: ae5598b33a19ad1e23e775d6648f97375c3529c970905f489358a21055b65e53
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -33,20 +31,19 @@ jobs:
           REF_TYPE: ${{ github.ref_type }}
           TAG: ${{ github.ref_name }}
         run: |
-          version="$(sed -nE 's/^ *MARKETING_VERSION: "(.*)"$/\1/p' project.yml)"
+          set -euo pipefail
+          # Every configuration must agree on one version; anything else fails the job.
+          version="$(sed -nE 's/^[[:space:]]*MARKETING_VERSION = "?([^";]*)"?;$/\1/p' MIDIRouter.xcodeproj/project.pbxproj | sort -u)"
+          if ! [[ "$version" =~ ^[0-9]+(\.[0-9]+){1,2}$ ]]; then
+            echo "::error::Expected one numeric MARKETING_VERSION in MIDIRouter.xcodeproj; got: ${version:-none}"
+            exit 1
+          fi
           if [ "$REF_TYPE" != tag ] || [ "$TAG" != "v$version" ]; then
             echo "::error::Run from tag v$version (MARKETING_VERSION); got $REF_TYPE $TAG"
             exit 1
           fi
       - name: Toolchain
-        run: |
-          set -euo pipefail
-          curl --silent --show-error --location --fail --output "$RUNNER_TEMP/xcodegen.zip" \
-            "https://github.com/yonaskolb/XcodeGen/releases/download/$XCODEGEN_VERSION/xcodegen.zip"
-          echo "$XCODEGEN_SHA256  $RUNNER_TEMP/xcodegen.zip" | shasum --algorithm 256 --check
-          unzip -q "$RUNNER_TEMP/xcodegen.zip" -d "$RUNNER_TEMP"
-          echo "$RUNNER_TEMP/xcodegen/bin" >> "$GITHUB_PATH"
-          xcodebuild -version
+        run: xcodebuild -version
       - name: Install signing assets
         env:
           APP_CERT_P12: ${{ secrets.MAS_APP_CERT_P12 }}
