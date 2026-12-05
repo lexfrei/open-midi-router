@@ -43,21 +43,23 @@ make app-store TEAM_ID=<team id> BUILD_NUMBER=<build number>
 
 `make app-sandbox` builds an ad-hoc-signed sandboxed application at `.build/sandbox/Build/Products/Release/Open MIDI Router.app` for local checks. `make app-store` archives the application, signs it with the `Apple Distribution` identity and the `MIDI Router Mac App Store` provisioning profile (override with `STORE_PROFILE`), and exports `.build/app-store/Open MIDI Router.pkg` signed with the `3rd Party Mac Developer Installer` identity. Both identities and the profile must be installed locally.
 
-The App Store workflow runs when a GitHub release is published, except prereleases, or when it is started manually from a tag. It runs only from the tag `v<MARKETING_VERSION>`, builds with `make app-store` using `<run number>.<run attempt>` as the build number, and uploads the package to App Store Connect. Submitting the build for review stays in App Store Connect.
+The App Store workflow runs when a GitHub release is published, except prereleases, or when it is started manually from a tag. It runs only from the tag `v<MARKETING_VERSION>` and has two jobs on separate runners. The `build` job builds with `make app-store` using `<run number>.<run attempt>` as the build number and stores the package as a workflow artifact kept for seven days. The `upload` job starts after it, does not check out the repository, downloads the package and uploads it to App Store Connect. Approve the `upload` job within seven days of the `build` job storing the package; once the artifact expires, the download fails and the release needs a full re-run. Submitting the build for review stays in App Store Connect.
 
-Build numbers come from the workflow run counter, and App Store Connect rejects a build number that is not higher than the last one uploaded. Upload builds only through the workflow; a manual upload with a higher `BUILD_NUMBER` blocks later workflow uploads until the run counter passes it.
+The upload runs on its own runner so that a process left behind by build tools or package dependencies is not running on the machine where the App Store Connect API key is written to disk.
 
-The job runs in the `app-store` environment, which requires the repository owner to approve each run and accepts only `v*` tags. The signing secrets are environment secrets, so a workflow on another branch cannot read them:
+Build numbers come from the workflow run counter, and App Store Connect rejects a build number that is not higher than the last one uploaded. Upload builds only through the workflow; a manual upload with a higher `BUILD_NUMBER` blocks later workflow uploads until the run counter passes it. Re-running only the `upload` job sends the same build number again, so once App Store Connect has accepted that build, a new upload needs a full re-run of the workflow.
 
-| Secret | Content |
-| --- | --- |
-| `MAS_APP_CERT_P12` | Base64 of the `Apple Distribution` certificate and private key (`.p12`) |
-| `MAS_INSTALLER_CERT_P12` | Base64 of the `3rd Party Mac Developer Installer` certificate and private key (`.p12`) |
-| `MAS_CERT_PASSWORD` | Password of both `.p12` files |
-| `MAS_PROVISIONING_PROFILE` | Base64 of the `MIDI Router Mac App Store` provisioning profile |
-| `ASC_KEY_ID` | App Store Connect API key ID (App Manager role) |
-| `ASC_ISSUER_ID` | App Store Connect API issuer ID |
-| `ASC_KEY_P8` | App Store Connect API private key (`.p8` text) |
+Both jobs run in the `app-store` environment, which requires the repository owner to approve each job and accepts only `v*` tags, so every release needs two approvals: one before the build and one before the upload. The secrets are environment secrets, so a workflow on another branch cannot read them. Each job receives only its own secrets:
+
+| Secret | Job | Content |
+| --- | --- | --- |
+| `MAS_APP_CERT_P12` | `build` | Base64 of the `Apple Distribution` certificate and private key (`.p12`) |
+| `MAS_INSTALLER_CERT_P12` | `build` | Base64 of the `3rd Party Mac Developer Installer` certificate and private key (`.p12`) |
+| `MAS_CERT_PASSWORD` | `build` | Password of both `.p12` files |
+| `MAS_PROVISIONING_PROFILE` | `build` | Base64 of the `MIDI Router Mac App Store` provisioning profile |
+| `ASC_KEY_ID` | `upload` | App Store Connect API key ID (App Manager role) |
+| `ASC_ISSUER_ID` | `upload` | App Store Connect API issuer ID |
+| `ASC_KEY_P8` | `upload` | App Store Connect API private key (`.p8` text) |
 
 Certificates and the profile expire after one year and must be renewed together with these secrets.
 
